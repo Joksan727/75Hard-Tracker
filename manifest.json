@@ -1,0 +1,10 @@
+{
+  "name": "Jibari 75 Hard Tracker",
+  "short_name": "75 Hard",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#111827",
+  "description": "A simple mobile tracker for 75 Hard workouts, water, reading, meals, and daily logs.",
+  "icons": []
+}

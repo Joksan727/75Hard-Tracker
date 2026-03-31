@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Jibari 75 Hard Tracker</title>
+  <meta name="theme-color" content="#111827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="75 Hard">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <p class="eyebrow">Jibari</p>
+      <h1>75 Hard Tracker</h1>
+      <p class="sub">Built for Joksan — simple, mobile, no nonsense.</p>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="card hero-card">
+      <div>
+        <p class="label">Today</p>
+        <h2 id="todayLabel">Day 1</h2>
+        <p id="dateLabel" class="muted"></p>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <span class="stat-label">Completed</span>
+          <strong id="completedCount">0/7</strong>
+        </div>
+        <div>
+          <span class="stat-label">Streak</span>
+          <strong id="streakCount">0</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Daily checklist</h3>
+      <div class="checklist" id="checklist"></div>
+    </section>
+
+    <section class="card">
+      <h3>Daily log</h3>
+      <div class="form-grid">
+        <label>Weight
+          <input id="weight" type="number" inputmode="decimal" placeholder="320">
+        </label>
+        <label>Pain level (1–10)
+          <input id="pain" type="number" inputmode="numeric" min="1" max="10" placeholder="3">
+        </label>
+        <label>Sleep (hours)
+          <input id="sleep" type="number" inputmode="decimal" placeholder="7">
+        </label>
+        <label>Workout 1
+          <input id="workout1" type="text" placeholder="Band Strength A">
+        </label>
+        <label>Workout 2
+          <input id="workout2" type="text" placeholder="Outdoor walk">
+        </label>
+        <label>Meal 1
+          <input id="meal1" type="text" placeholder="Eggs + ground beef">
+        </label>
+        <label>Meal 2
+          <input id="meal2" type="text" placeholder="Steak + eggs">
+        </label>
+      </div>
+      <label class="notes-label">Notes
+        <textarea id="notes" rows="4" placeholder="How did today go?"></textarea>
+      </label>
+      <button id="saveDayBtn" class="primary-btn">Save today</button>
+      <p id="saveStatus" class="muted small"></p>
+    </section>
+
+    <section class="card">
+      <h3>75-day progress</h3>
+      <div class="progress-wrap">
+        <div class="progress-bar"><div id="progressFill"></div></div>
+        <p id="progressText" class="muted small"></p>
+      </div>
+      <div class="day-nav">
+        <button id="prevDayBtn" class="ghost-btn">← Previous</button>
+        <button id="nextDayBtn" class="ghost-btn">Next →</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Weekly review</h3>
+      <div class="form-grid">
+        <label>Biggest win
+          <input id="weeklyWin" type="text" placeholder="Stayed consistent">
+        </label>
+        <label>Main fix for next week
+          <input id="weeklyFix" type="text" placeholder="Get water done earlier">
+        </label>
+      </div>
+      <button id="saveWeeklyBtn" class="secondary-btn">Save weekly review</button>
+    </section>
+
+    <section class="card small-card">
+      <h3>75 Hard rules</h3>
+      <ul>
+        <li>Follow the diet</li>
+        <li>2 workouts, 45 minutes each</li>
+        <li>1 workout outdoors</li>
+        <li>1 gallon of water</li>
+        <li>10 pages of reading</li>
+        <li>Progress picture</li>
+        <li>No alcohol, no cheat logic</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
